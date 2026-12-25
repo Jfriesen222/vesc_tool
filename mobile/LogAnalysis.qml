@@ -752,8 +752,7 @@ Item {
             return
         }
 
-        loadedCsvText = text
-        loadedFileName = fileName
+        pendingSaveText = text
         saveCsvDialog.currentFile = fileName.replace(".vesclog", ".csv")
         saveCsvDialog.open()
     }
